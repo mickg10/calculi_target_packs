@@ -1,0 +1,41 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "matrix_free_payloaded_transfer_wip_20260719",
+  "title": "Matrix-free payloaded transfer active-package snapshot",
+  "status": "work_in_progress",
+  "created_utc": "2026-07-19T20:14:01Z",
+  "source": {
+    "repository": "unpublished:vibration_mount_worktree",
+    "branch": "master",
+    "commit": "63575f3ad4933f54f2335930897ea3e2c094b42e",
+    "provenance": "Snapshot of the ignored/additive package ccx_optimize/repro_cases/matrix_free_payloaded_transfer_20260716 after CCXMOD1 and deterministic p035 input-preparation work. The archive SHA, not the outer base commit, binds these bytes."
+  },
+  "objects": [
+    {
+      "role": "portable_wip_source_reference_test_archive",
+      "sha256": "61304491534ec9154c98c2c0f05b7b642a7d775e9b5e9a3777882d9127c37c5a",
+      "bytes": 10130627,
+      "asset_name": "sha256-61304491534ec9154c98c2c0f05b7b642a7d775e9b5e9a3777882d9127c37c5a.tar.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "tar.zst",
+      "unpacked_sha256": "3d7e706eeaffc74d34bef7647a7e94d6ee731aab9574a5d3e94ae014dcba44d7",
+      "unpacked_bytes": 74147840,
+      "member_count": 174
+    }
+  ],
+  "verification": {
+    "integrity_and_extract": "python3 scripts/fetch_pack.py matrix_free_payloaded_transfer_wip_20260719 --dest downloads --extract",
+    "lightweight_tests": "python3 tests/run_unit_tests.py",
+    "package_audit": "./scripts/audit_package.sh",
+    "included_gate_frontier": "T0-T4 green; T5 pending/red; T6 input readiness only"
+  },
+  "claims": [
+    "The active package source, small references, tests, scripts, decks, and current gates are frozen into one content-addressed portable archive.",
+    "Mutable run directories, local builds, caches, and multi-gigabyte basis/solution streams are excluded."
+  ],
+  "non_claims": [
+    "This work-in-progress snapshot is not a released solver binary.",
+    "T5, T6 response parity, T7, T8, N1, N2, N3, and product Gate 13 authority are not claimed.",
+    "The p035 deterministic input ledger does not itself constitute a forced-response solve or gate pass."
+  ]
+}

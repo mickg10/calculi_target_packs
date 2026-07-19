@@ -1,0 +1,46 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "row236_ttgmg_fine_v1",
+  "title": "Row236 reduced TT-GMG fine dump v1",
+  "status": "target",
+  "created_utc": "2026-07-19T20:14:01Z",
+  "source": {
+    "repository": "https://github.com/mickg10/CalculiX.git",
+    "branch": "tt-gmg-run67-pack-registry-20260719",
+    "commit": "78d5e279472e04b4878584242d1e86b7728c9cdb",
+    "provenance": "Exact local .tt_gmg_cache object used by the committed TT-GMG handoff; source dump identity also matches tt_gmg/evidence/row236_brick_v1/manifest.json."
+  },
+  "objects": [
+    {
+      "role": "reduced_row236_fine_dump",
+      "sha256": "8f13780171520a82d349e69b3c581e3278bf3b927cef8d9d8a6cc987e85ce676",
+      "bytes": 748603422,
+      "asset_name": "sha256-8f13780171520a82d349e69b3c581e3278bf3b927cef8d9d8a6cc987e85ce676.row236_fine.bin.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "tt_gmg_fine_dump.zst",
+      "compression": "zstd",
+      "unpacked_sha256": "e58c212d593dd39884f9806558f1bfc30e6f2456708e61ed2ca1f32220f13638",
+      "unpacked_bytes": 2611250272
+    }
+  ],
+  "verification": {
+    "integrity": "python3 scripts/fetch_pack.py row236_ttgmg_fine_v1 --dest downloads",
+    "decompression": "zstd -t sha256-8f13780171520a82d349e69b3c581e3278bf3b927cef8d9d8a6cc987e85ce676.row236_fine.bin.zst",
+    "unpacked_identity": "zstd -dc <asset> | shasum -a 256",
+    "expected_problem": {
+      "active_nodes": 1290738,
+      "matrix_blocks": 32999884,
+      "grid_box": [559, 273, 229],
+      "reduced_golden_max_u": 95.8129714
+    }
+  },
+  "claims": [
+    "The compressed and decompressed row236 fine-dump bytes are content-addressed.",
+    "The decompressed SHA-256 matches the source identity recorded by the TT-GMG brick-v1 evidence."
+  ],
+  "non_claims": [
+    "This object does not close G1, G2, G4, cold, warm, stretch, or full-CCX acceptance.",
+    "The reduced golden is not the full row236 maxU=107.0569734213 product-path golden.",
+    "No hardware action or solver execution is performed by fetching the object."
+  ]
+}

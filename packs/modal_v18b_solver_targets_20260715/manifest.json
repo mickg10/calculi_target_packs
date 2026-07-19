@@ -1,0 +1,96 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "modal_v18b_solver_targets_20260715",
+  "title": "Row681 v18b structure-only modal target deck ladder",
+  "status": "frozen",
+  "created_utc": "2026-07-19T20:14:01Z",
+  "source": {
+    "repository": "unpublished:vibration_mount_worktree",
+    "branch": "master",
+    "commit": "63575f3ad4933f54f2335930897ea3e2c094b42e",
+    "provenance": "Exact compressed inputs from ccx_optimize/repro_cases/modal_amx_factor_solve_20260715/decks; object SHA-256 is authoritative because the source package is an ignored local worktree."
+  },
+  "objects": [
+    {
+      "role": "modal_deck_0p10mm",
+      "sha256": "95d2f82ed03ced51093acc2c8b52964a83d5d66ac853c27ef36b0171afa9fe2c",
+      "bytes": 601448979,
+      "asset_name": "sha256-95d2f82ed03ced51093acc2c8b52964a83d5d66ac853c27ef36b0171afa9fe2c.modal_010mm_v18b.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst"
+    },
+    {
+      "role": "modal_deck_0p15mm",
+      "sha256": "897ce8a912ffa7e24f491cc9cd1ee6bcba20ba4ca72cb653399f5988e6454e3a",
+      "bytes": 186957657,
+      "asset_name": "sha256-897ce8a912ffa7e24f491cc9cd1ee6bcba20ba4ca72cb653399f5988e6454e3a.modal_015mm_v18b.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst"
+    },
+    {
+      "role": "modal_deck_0p20mm",
+      "sha256": "d323012fb5540724471391b72430ebe8c84652a6b4d422f0eba970d1c72b226f",
+      "bytes": 44133833,
+      "asset_name": "sha256-d323012fb5540724471391b72430ebe8c84652a6b4d422f0eba970d1c72b226f.modal_020mm_v18b.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst"
+    },
+    {
+      "role": "modal_deck_0p25mm",
+      "sha256": "b1505181f3d3ca2cecc66e6e8ff6090b6979d8aa38fa67423e2a9c66c43faf2b",
+      "bytes": 24555353,
+      "asset_name": "sha256-b1505181f3d3ca2cecc66e6e8ff6090b6979d8aa38fa67423e2a9c66c43faf2b.modal_025mm_v18b.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst"
+    },
+    {
+      "role": "modal_deck_0p30mm",
+      "sha256": "70c92570517c34c2c32e31733894148b2b5b16a67b3fa51e09f4d4bc39fe36fd",
+      "bytes": 15330907,
+      "asset_name": "sha256-70c92570517c34c2c32e31733894148b2b5b16a67b3fa51e09f4d4bc39fe36fd.modal_030mm_v18b.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst"
+    },
+    {
+      "role": "modal_deck_0p35mm",
+      "sha256": "46b2f51986abd9f255128bc1a1497b5c09311af8fc48c9b3457e364fc6359695",
+      "bytes": 9121314,
+      "asset_name": "sha256-46b2f51986abd9f255128bc1a1497b5c09311af8fc48c9b3457e364fc6359695.modal_035mm_v18b.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst"
+    },
+    {
+      "role": "modal_deck_0p50mm",
+      "sha256": "7ef787b7cb230f6362a47e8bf9e310b7e51800350fe7a8ab43803df25ea62d9c",
+      "bytes": 8038681,
+      "asset_name": "sha256-7ef787b7cb230f6362a47e8bf9e310b7e51800350fe7a8ab43803df25ea62d9c.modal_p50_0p5mm.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst"
+    },
+    {
+      "role": "portable_solver_source_and_runbooks",
+      "sha256": "0dfa9d44db4210407e5e93e5f4841fea6db87797ac9e0c01546ff16b304132bc",
+      "bytes": 89593,
+      "asset_name": "sha256-0dfa9d44db4210407e5e93e5f4841fea6db87797ac9e0c01546ff16b304132bc.tar.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "tar.zst",
+      "unpacked_sha256": "e4f0e4ca965372beb06f8697fd74002f93beb73ed6008364fec305084e850e52",
+      "unpacked_bytes": 716800,
+      "member_count": 32
+    }
+  ],
+  "verification": {
+    "integrity": "python3 scripts/fetch_pack.py modal_v18b_solver_targets_20260715 --dest downloads",
+    "compression_test": "zstd -t <each asset>"
+  },
+  "claims": [
+    "All seven compressed deck streams are individually content-addressed.",
+    "The ladder covers 0.50, 0.35, 0.30, 0.25, 0.20, 0.15, and 0.10 mm target pitches.",
+    "The portable companion binds the solver source and runbooks separately from the large inputs."
+  ],
+  "non_claims": [
+    "Deck storage alone does not certify an eigenpair, continuum limit, or product result.",
+    "This pack does not include multi-gigabyte Ritz checkpoints or local run scratch.",
+    "The decks are structure-only and do not add rigid microphone inertia."
+  ]
+}

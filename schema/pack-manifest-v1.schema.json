@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mickg10/calculi_target_packs/schema/pack-manifest-v1.schema.json",
+  "title": "Calculi target pack manifest v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "pack_id",
+    "title",
+    "status",
+    "created_utc",
+    "source",
+    "objects",
+    "verification",
+    "claims",
+    "non_claims"
+  ],
+  "properties": {
+    "schema": {"const": "calculi_target_pack_v1"},
+    "pack_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_]+$"},
+    "title": {"type": "string", "minLength": 1},
+    "status": {"enum": ["target", "reproducer", "work_in_progress", "frozen"]},
+    "created_utc": {"type": "string", "format": "date-time"},
+    "source": {
+      "type": "object",
+      "required": ["repository", "branch", "commit"],
+      "properties": {
+        "repository": {"type": "string"},
+        "branch": {"type": "string"},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"}
+      }
+    },
+    "objects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "sha256",
+          "bytes",
+          "asset_name",
+          "release_tag",
+          "format"
+        ],
+        "properties": {
+          "role": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "bytes": {"type": "integer", "minimum": 1},
+          "asset_name": {"type": "string"},
+          "release_tag": {"type": "string"},
+          "format": {"type": "string"},
+          "unpacked_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "unpacked_bytes": {"type": "integer", "minimum": 1}
+        }
+      }
+    },
+    "verification": {"type": "object"},
+    "claims": {"type": "array", "items": {"type": "string"}},
+    "non_claims": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "rigid_body_modal_c3d8_20260716",
+  "title": "CalculiX C3D8 rigid-body modal sparsity limitation reproducer",
+  "status": "reproducer",
+  "created_utc": "2026-07-19T20:14:01Z",
+  "source": {
+    "repository": "unpublished:vibration_mount_worktree",
+    "branch": "master",
+    "commit": "63575f3ad4933f54f2335930897ea3e2c094b42e",
+    "provenance": "Complete local work pack ccx_optimize/repro_cases/rigid_body_modal_c3d8_20260716, including decks, logs, scripts, and the fresh four-case record."
+  },
+  "objects": [
+    {
+      "role": "portable_reproducer_archive",
+      "sha256": "90d583afe4fe1352f971f2459ad726073fdc640070f39440ab18e708f66a2262",
+      "bytes": 1955229,
+      "asset_name": "sha256-90d583afe4fe1352f971f2459ad726073fdc640070f39440ab18e708f66a2262.tar.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "tar.zst",
+      "unpacked_sha256": "678c16376bb6158adb7c1dfcdbd520bb9a7ff153353a87fc7cf3b73831e37fcb",
+      "unpacked_bytes": 41062400,
+      "member_count": 52
+    }
+  ],
+  "verification": {
+    "integrity_and_extract": "python3 scripts/fetch_pack.py rigid_body_modal_c3d8_20260716 --dest downloads --extract",
+    "rerun": "python3 verify.py --ccx /absolute/path/to/ccx --output verification_fresh",
+    "recorded_cases": {
+      "rigid_accel_direct": 201,
+      "rigid_stock_solver_path_same_build": 201,
+      "rigid_without_rot_node": 201,
+      "distributed_mass_control": 0
+    }
+  },
+  "claims": [
+    "The archive deterministically preserves the three failing rigid variants and green distributed-mass control.",
+    "The recorded failure occurs before factor/solve backend work in the tested fork binary."
+  ],
+  "non_claims": [
+    "The included historical record does not claim an independently built upstream stock executable was tested.",
+    "The two-axis point-mass repro does not represent a complete production 6x6 microphone inertia.",
+    "Packaging the limitation is not a fix for CalculiX MPC sparsity reservation."
+  ]
+}

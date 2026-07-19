@@ -1,0 +1,40 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "row236_path02_fulltrunk_hubfan_20260615",
+  "title": "Row236 Path 02 full-trunk/hub-fan CCX reproducer",
+  "status": "reproducer",
+  "created_utc": "2026-07-19T20:14:01Z",
+  "source": {
+    "repository": "unpublished:vibration_mount_worktree",
+    "branch": "master",
+    "commit": "63575f3ad4933f54f2335930897ea3e2c094b42e",
+    "provenance": "Curated from ccx_optimize/repro_cases/row236_path02_fulltrunk_hubfan_20260615; exp/dump and mutable runs were excluded."
+  },
+  "objects": [
+    {
+      "role": "portable_reproducer_archive",
+      "sha256": "97ec0d8d7690c1eadf9734fc39834b3aed78e13ea4f7b7b2cdb795cce516f252",
+      "bytes": 10344074,
+      "asset_name": "sha256-97ec0d8d7690c1eadf9734fc39834b3aed78e13ea4f7b7b2cdb795cce516f252.tar.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "tar.zst",
+      "unpacked_sha256": "aad9e4e1aad1b4da9d082e41507119af5510b72b50819e4b85bff68274785fbd",
+      "unpacked_bytes": 121159680,
+      "member_count": 23
+    }
+  ],
+  "verification": {
+    "integrity_and_extract": "python3 scripts/fetch_pack.py row236_path02_fulltrunk_hubfan_20260615 --dest downloads --extract",
+    "source_deck_sha256": "7eda2e1f1a70cacf6670d0194b84c2e6f81ca7e71b6e59f57d964289223a7fdf",
+    "source_deck_bytes": 121033502
+  },
+  "claims": [
+    "The exact deck, package metadata, scripts, and small observed records form a deterministic portable archive.",
+    "The stored source deck is byte-addressed independently inside the pack contract."
+  ],
+  "non_claims": [
+    "The archive excludes the replaceable 1.87 GB matrix dump and large result DAT.",
+    "The APHYSICAL partition is not whole-holder, contact, retention, acoustic, or product authority.",
+    "Historical thread-sensitive outcomes must be rerun against a named CalculiX binary before comparison."
+  ]
+}

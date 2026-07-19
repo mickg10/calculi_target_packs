@@ -1,0 +1,63 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "payloaded_modal_v18b_exact_decks_20260716",
+  "title": "Row681 v18b payloaded exact modal anchor decks",
+  "status": "frozen",
+  "created_utc": "2026-07-19T20:14:01Z",
+  "source": {
+    "repository": "unpublished:vibration_mount_worktree",
+    "branch": "master",
+    "commit": "63575f3ad4933f54f2335930897ea3e2c094b42e",
+    "provenance": "Exact compressed inputs from ccx_optimize/repro_cases/payloaded_modal_v18b_20260716/decks; object SHA-256 is authoritative."
+  },
+  "objects": [
+    {
+      "role": "payloaded_exact_deck_0p35mm",
+      "sha256": "22c7663dfd79e65b0683eec33787b636972966990a7689bb5f1a3ad9516c0199",
+      "bytes": 9141941,
+      "asset_name": "sha256-22c7663dfd79e65b0683eec33787b636972966990a7689bb5f1a3ad9516c0199.payloaded_035mm_v18b.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst",
+      "unpacked_sha256": "d95d1c179faa61fb02413cf2d7a35c5e53018fed22f2c24e287d152de62d320f"
+    },
+    {
+      "role": "payloaded_exact_deck_0p30mm",
+      "sha256": "e7e874ebac3a626a9fe1590ca0e2ad301a2e1944fafed2880d15ab0d7c246953",
+      "bytes": 15362899,
+      "asset_name": "sha256-e7e874ebac3a626a9fe1590ca0e2ad301a2e1944fafed2880d15ab0d7c246953.payloaded_030mm_v18b.inp.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "calculix.inp.zst"
+    },
+    {
+      "role": "portable_source_and_small_authority_companion",
+      "sha256": "2cd92271244c621db26c9dc589fb666396f480142a9c9121e9582fe284f37f46",
+      "bytes": 899561,
+      "asset_name": "sha256-2cd92271244c621db26c9dc589fb666396f480142a9c9121e9582fe284f37f46.tar.zst",
+      "release_tag": "packs-v1-20260719",
+      "format": "tar.zst",
+      "unpacked_sha256": "f250eb5a5827f90042b66072a48f0e2e78be5a2a68d7bb3376541f3a1eeca44f",
+      "unpacked_bytes": 9226240,
+      "member_count": 252
+    }
+  ],
+  "verification": {
+    "integrity": "python3 scripts/fetch_pack.py payloaded_modal_v18b_exact_decks_20260716 --dest downloads",
+    "compression_test": "zstd -t <each asset>",
+    "p035_dimensions": {
+      "nodes": 1358293,
+      "active_equations": 3897114,
+      "lands": 13871,
+      "payload_kg": 0.372
+    }
+  },
+  "claims": [
+    "The 0.35 mm and 0.30 mm compressed anchor decks are content-addressed.",
+    "The p035 compressed and decompressed identities match the deterministic T6 input ledger.",
+    "Portable source and small authority records are stored separately from the large exact-vector artifacts."
+  ],
+  "non_claims": [
+    "The decks do not themselves store or certify the exact modal vectors.",
+    "This pack does not grant T6 forced-response, N1, N2, N3, or product authority.",
+    "The distributed-LANDS payload is not a general rigid 6x6 microphone model."
+  ]
+}
