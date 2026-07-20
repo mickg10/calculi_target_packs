@@ -25,8 +25,8 @@
   ],
   "verification": {
     "integrity_and_extract": "python3 scripts/fetch_pack.py matrix_free_payloaded_transfer_wip_20260719 --dest downloads --extract",
-    "lightweight_tests": "python3 tests/run_unit_tests.py",
-    "package_audit": "./scripts/audit_package.sh",
+    "clean_native_build_and_tests": "./scripts/build.sh --test",
+    "package_audit": "./scripts/audit_package.sh --out /tmp/matrix_free_payloaded_transfer_package_audit.json",
     "included_gate_frontier": "T0-T4 green; T5 pending/red; T6 input readiness only"
   },
   "claims": [

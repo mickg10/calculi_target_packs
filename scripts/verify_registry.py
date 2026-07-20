@@ -58,6 +58,32 @@ def main() -> int:
             require(HEX64.fullmatch(digest) is not None, f"bad object SHA: {pack_id}")
             require(asset_name.startswith(f"sha256-{digest}."), f"asset is not content-addressed: {asset_name}")
             require(int(obj["bytes"]) > 0, f"empty object: {asset_name}")
+            require(bool(obj.get("release_tag")), f"missing release tag: {asset_name}")
+            require(bool(obj.get("format")), f"missing object format: {asset_name}")
+            unpacked_sha = obj.get("unpacked_sha256")
+            unpacked_bytes = obj.get("unpacked_bytes")
+            require(
+                (unpacked_sha is None) == (unpacked_bytes is None),
+                f"partial unpacked identity: {asset_name}",
+            )
+            if unpacked_sha is not None:
+                require(
+                    isinstance(unpacked_sha, str)
+                    and HEX64.fullmatch(unpacked_sha) is not None,
+                    f"bad unpacked SHA: {asset_name}",
+                )
+                require(
+                    isinstance(unpacked_bytes, int) and unpacked_bytes > 0,
+                    f"bad unpacked byte count: {asset_name}",
+                )
+            member_count = obj.get("member_count")
+            if member_count is not None:
+                require(
+                    obj.get("format") == "tar.zst"
+                    and isinstance(member_count, int)
+                    and member_count > 0,
+                    f"invalid tar member count: {asset_name}",
+                )
             prior = seen_assets.get(asset_name)
             identity = (int(obj["bytes"]), digest)
             require(prior is None or prior == identity, f"conflicting object identity: {asset_name}")

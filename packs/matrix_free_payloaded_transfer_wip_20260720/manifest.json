@@ -1,0 +1,47 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "matrix_free_payloaded_transfer_wip_20260720",
+  "title": "Matrix-free payloaded transfer T5 Stage-1 evidence snapshot",
+  "status": "work_in_progress",
+  "created_utc": "2026-07-20T06:59:34Z",
+  "source": {
+    "repository": "unpublished:vibration_mount_worktree",
+    "branch": "master",
+    "commit": "63575f3ad4933f54f2335930897ea3e2c094b42e",
+    "provenance": "Snapshot of ccx_optimize/repro_cases/matrix_free_payloaded_transfer_20260716 after T0-T4 closure, guarded T5 V-cycle Stage-1 execution, and T11-T14 contract implementation. The content-addressed archive, rather than the unpublished outer worktree commit alone, binds the packaged bytes."
+  },
+  "objects": [
+    {
+      "role": "portable_wip_source_reference_test_and_handoff_archive",
+      "sha256": "311ab505657337acbd948d3e55549a631ba6bad28763500f4c8ca25e5c56d65d",
+      "bytes": 10582034,
+      "asset_name": "sha256-311ab505657337acbd948d3e55549a631ba6bad28763500f4c8ca25e5c56d65d.tar.zst",
+      "release_tag": "packs-v2-20260720",
+      "format": "tar.zst",
+      "unpacked_sha256": "8edfbd2cad1fbda4626b7883b271bd5a47909d3da2dec54ac30db4683f83fb62",
+      "unpacked_bytes": 76482560,
+      "member_count": 320
+    }
+  ],
+  "verification": {
+    "integrity_and_extract": "python3 scripts/fetch_pack.py matrix_free_payloaded_transfer_wip_20260720 --dest downloads --extract",
+    "clean_native_build_and_tests": "./scripts/build.sh --test",
+    "package_audit": "./scripts/audit_package.sh --out /tmp/matrix_free_payloaded_transfer_package_audit.json",
+    "internal_manifest": "./scripts/write_manifest.sh --check",
+    "included_gate_frontier": "T0-T4 green; T5 V-cycle Stage 1 accuracy-red; later numerical gates not issued"
+  },
+  "claims": [
+    "The active package source, small references, 158-test suite, scripts, decks, current T0-T4 gates, and path-free T5 Stage-1 evidence are frozen into one content-addressed portable archive.",
+    "A clean extraction rebuilt successfully, passed all 158 tests, passed the package-schema audit, and reproduced its internal SHA-256 manifest before publication.",
+    "The preregistered T5 Stage-1 V-cycle pilot improved the matched additive residual by 4.049992x but remained accuracy-red at true residual 1.8749710202815183e-4 against the unchanged 1e-8 gate.",
+    "Frozen copies of the optimization goal, package work log, optimization runbook, and GMG handoff are included for reproducible continuation.",
+    "Mutable run directories, local builds, caches, and multi-gigabyte basis or solution streams are excluded."
+  ],
+  "non_claims": [
+    "This work-in-progress snapshot is not a released product solver binary or a product transfer result.",
+    "T5 is red; Stage 2 was not authorized or run, and T6, T7, T8, T9, T10, T11, T12, T13, T14, N1, N2, N3, and product Gate 13 authority are not claimed as numerical passes.",
+    "Implementation and tests for guarded later-stage contracts do not issue their ordered numerical gates.",
+    "Raw large run artifacts are not in the archive; their compact packaged evidence records bind the reported identities and measurements.",
+    "The live registry pointer is deliberately absent from the archive under the documented acyclic-pointer protocol."
+  ]
+}

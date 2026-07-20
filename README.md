@@ -27,6 +27,7 @@ pack ID to the SHA-256 of its manifest.
 ```sh
 python3 scripts/rebuild_index.py --check
 python3 scripts/verify_registry.py
+python3 -m unittest discover -s tests
 ```
 
 To verify already-downloaded release objects too:
@@ -45,8 +46,13 @@ python3 scripts/fetch_pack.py row236_ttgmg_fine_v1 --dest downloads
 ```
 
 The fetcher selects the exact release tag and asset name from the manifest,
-then independently checks byte count and SHA-256. It never executes pack
-content. Use `--extract` only for deterministic `.tar.zst` pack archives.
+then independently checks compressed byte count/SHA-256 and, whenever the
+manifest supplies them, decompressed byte count/SHA-256. Tar extraction also
+checks the recorded member count and rejects links, special files, duplicate
+names, and path traversal. It never executes pack content. Use `--extract`
+only for deterministic `.tar.zst` pack archives when the archive's normalized
+top-level directory has no pre-existing files. Extraction creates that single
+top-level directory directly under `<dest>`; it does not double-nest the pack.
 
 ## Adding a pack
 
@@ -58,6 +64,33 @@ content. Use `--extract` only for deterministic `.tar.zst` pack archives.
 4. Write and validate `packs/<pack-id>/manifest.json`.
 5. Run `scripts/rebuild_index.py`, `scripts/verify_registry.py`, and a clean
    download verification before publishing the pack reference elsewhere.
+
+### Acyclic pointers for package snapshots
+
+When the archived source package itself contains a registry-pointer file, that
+pointer must be excluded from the archive it identifies. Otherwise the archive
+hash would depend on a registry commit that cannot exist until after the hash
+is known. Use this order:
+
+1. stage the package without its live registry pointer;
+2. build and upload the immutable SHA-addressed archive;
+3. commit and tag the pack manifest and rebuilt index;
+4. inject that exact commit/tag/object identity into the live source package
+   and into release metadata.
+
+The live pointer must record `registry_pointer_in_archive: false` and the exact
+excluded path. Never try to find a self-referential hash or retarget an older
+tag.
+
+Registry v2 also completes the previously omitted decompressed byte count for
+the frozen 0.35 mm payloaded deck. Its release object and both compressed and
+decompressed SHA-256 identities are unchanged; this is additive manifest
+metadata in the new commit, not a mutation of `packs-v1-20260719`.
+
+The v2 view of the original transfer WIP manifest likewise corrects its
+verification commands to build native binaries before running the suite and
+to supply the package audit's required output path. Its archived bytes and
+authority/non-authority claims are unchanged.
 
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.

@@ -2,11 +2,19 @@
   "packs": [
     {
       "manifest_path": "packs/matrix_free_payloaded_transfer_wip_20260719/manifest.json",
-      "manifest_sha256": "9ebd9cfe01fa9ba57f1ffcf97e91f46f57f229802c5110f4a59935cea45bdad0",
+      "manifest_sha256": "7813f50775c665d698fd18ac082950b867945803bc9e6b3201d7c756ab74ce79",
       "object_count": 1,
       "pack_id": "matrix_free_payloaded_transfer_wip_20260719",
       "status": "work_in_progress",
       "title": "Matrix-free payloaded transfer active-package snapshot"
+    },
+    {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_wip_20260720/manifest.json",
+      "manifest_sha256": "d09b727e446c040b6f507bebeca35d729c56c0e7d0302787ed30f909328fb8e7",
+      "object_count": 1,
+      "pack_id": "matrix_free_payloaded_transfer_wip_20260720",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer T5 Stage-1 evidence snapshot"
     },
     {
       "manifest_path": "packs/modal_v18b_solver_targets_20260715/manifest.json",
@@ -18,7 +26,7 @@
     },
     {
       "manifest_path": "packs/payloaded_modal_v18b_exact_decks_20260716/manifest.json",
-      "manifest_sha256": "b958ec3447c9f1d45c38f3ee5b20a42932c597e7bcf051c514a9fe734fb4ef84",
+      "manifest_sha256": "1bd1d1c087e15cac5ebf36796d0d3aa012023f2c8ac54c6081f97130a9811192",
       "object_count": 3,
       "pack_id": "payloaded_modal_v18b_exact_decks_20260716",
       "status": "frozen",

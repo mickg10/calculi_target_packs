@@ -18,7 +18,8 @@
       "asset_name": "sha256-22c7663dfd79e65b0683eec33787b636972966990a7689bb5f1a3ad9516c0199.payloaded_035mm_v18b.inp.zst",
       "release_tag": "packs-v1-20260719",
       "format": "calculix.inp.zst",
-      "unpacked_sha256": "d95d1c179faa61fb02413cf2d7a35c5e53018fed22f2c24e287d152de62d320f"
+      "unpacked_sha256": "d95d1c179faa61fb02413cf2d7a35c5e53018fed22f2c24e287d152de62d320f",
+      "unpacked_bytes": 110361812
     },
     {
       "role": "payloaded_exact_deck_0p30mm",

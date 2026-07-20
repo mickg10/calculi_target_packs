@@ -51,7 +51,12 @@
           "release_tag": {"type": "string"},
           "format": {"type": "string"},
           "unpacked_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
-          "unpacked_bytes": {"type": "integer", "minimum": 1}
+          "unpacked_bytes": {"type": "integer", "minimum": 1},
+          "member_count": {"type": "integer", "minimum": 1}
+        },
+        "dependentRequired": {
+          "unpacked_sha256": ["unpacked_bytes"],
+          "unpacked_bytes": ["unpacked_sha256"]
         }
       }
     },
