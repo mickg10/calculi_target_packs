@@ -92,6 +92,14 @@ verification commands to build native binaries before running the suite and
 to supply the package audit's required output path. Its archived bytes and
 authority/non-authority claims are unchanged.
 
+Registry v3 adds the distinct immutable pack
+`matrix_free_payloaded_transfer_block_schwarz_wip_20260720`. It stores the
+run-free dual-platform source/evidence archive, exact p010 VXM model, and exact
+`0.372 kg` distributed-payload sidecar as three independently SHA-addressed
+objects. The included Stage-1 marker records that the one response-blind pilot
+was consumed and RED; publication does not authorize a rerun or promote T5.
+The earlier v1/v2 tags, manifests, and release assets remain unchanged.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 

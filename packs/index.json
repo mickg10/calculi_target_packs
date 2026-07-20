@@ -1,6 +1,14 @@
 {
   "packs": [
     {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_block_schwarz_wip_20260720/manifest.json",
+      "manifest_sha256": "d4f373fc1745bcdbdce3dc451e756447f583ee30ff63af4e0574603ccf27e6b0",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_block_schwarz_wip_20260720",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer generation-2 block-Schwarz evidence and p010 inputs"
+    },
+    {
       "manifest_path": "packs/matrix_free_payloaded_transfer_wip_20260719/manifest.json",
       "manifest_sha256": "7813f50775c665d698fd18ac082950b867945803bc9e6b3201d7c756ab74ce79",
       "object_count": 1,
