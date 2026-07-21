@@ -100,6 +100,16 @@ objects. The included Stage-1 marker records that the one response-blind pilot
 was consumed and RED; publication does not authorize a rerun or promote T5.
 The earlier v1/v2 tags, manifests, and release assets remain unchanged.
 
+Registry v4 adds
+`matrix_free_payloaded_transfer_modal_schwarz_red_wip_20260721`. It preserves
+the consumed generation-3 modal-deflated symmetric block-Schwarz experiment,
+including its response-blind plan, corrected resource accounting, exact dense
+oracle, RED `200 Hz` observation, post-observation relaunch hardening, and
+durable exit-78 marker. The new archive is independently SHA-addressed; its
+unchanged p010 model and `0.372 kg` payload objects refer back to their exact
+v3 release SHAs instead of duplicating bytes. The result rejects this modal
+coarse action for promotion and authorizes no rerun or later gate.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 
