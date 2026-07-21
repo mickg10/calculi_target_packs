@@ -121,6 +121,18 @@ rejected on both controlling residual and matching persistent memory. No
 qualification, p010 scan, target response, or later gate is authorized. The
 unchanged p010 model and payload remain SHA references to their v3 assets.
 
+Registry v6 adds
+`matrix_free_payloaded_transfer_coarse_polynomial_red_wip_20260721`. It
+preserves the complete Generation-6 dual-platform pre-observation freeze,
+marker-free p035/p030 anchor preflight, and terminal-RED ten-case p035 P1
+screen. All ten markers were consumed once, but all native processes stopped
+in response-blind setup before any PCG iteration: six on the production-size
+Rademacher unit-norm guard and four distributed six-field cases on a generic
+setup gate that emitted no individual failing predicate. No convergence
+value, candidate selection, p010 scan, target response, or later gate exists.
+The archive is independently SHA-addressed, while the unchanged p010 model and
+payload remain exact references to their v3 objects.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 
