@@ -110,6 +110,17 @@ unchanged p010 model and `0.372 kg` payload objects refer back to their exact
 v3 release SHAs instead of duplicating bytes. The result rejects this modal
 coarse action for promotion and authorizes no rerun or later gate.
 
+Registry v5 adds
+`matrix_free_payloaded_transfer_smoothed_aggregation_red_wip_20260721`. It
+preserves the complete response-blind Generation-4 p035/p030 fixed-budget
+calibration, including the pre-observation v1 invalidation, repaired v2 source
+freeze, exact Linux binaries, all 20 files / 180 solves, formal null-selection
+RED audit, nested one-shot evidence, and final `198/198` plus `198/198` Linux
+verification. The three-translation scalar smoothed-aggregation family is
+rejected on both controlling residual and matching persistent memory. No
+qualification, p010 scan, target response, or later gate is authorized. The
+unchanged p010 model and payload remain SHA references to their v3 assets.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 

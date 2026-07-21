@@ -17,6 +17,14 @@
       "title": "Matrix-free payloaded transfer generation-3 modal-Schwarz RED evidence and p010 inputs"
     },
     {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_smoothed_aggregation_red_wip_20260721/manifest.json",
+      "manifest_sha256": "fd5502b9a6f4f2f46069a6f5d107c7b021c908cb456c3f3b0ad88cd096a73ffa",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_smoothed_aggregation_red_wip_20260721",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer generation-4 smoothed-aggregation RED evidence and p010 inputs"
+    },
+    {
       "manifest_path": "packs/matrix_free_payloaded_transfer_wip_20260719/manifest.json",
       "manifest_sha256": "7813f50775c665d698fd18ac082950b867945803bc9e6b3201d7c756ab74ce79",
       "object_count": 1,
