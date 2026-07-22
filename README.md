@@ -202,6 +202,20 @@ the unchanged p010 model and payload as v3 SHA references, but no p010,
 forcing, response, GPU, or Metal result was produced. Generation 8 P1B is
 closed and publication authorizes no rerun or later gate.
 
+Registry v12 adds
+`matrix_free_payloaded_transfer_generation9_global_polynomial_p035_green_wip_20260722`.
+It preserves the materially distinct response-blind Generation-9 action that
+wraps the complete Generation-2 block-Schwarz preconditioner in fixed degree-2
+and degree-3 whole-action Chebyshev inverse polynomials. All four immutable
+p035 cases are internally GREEN, swap-free, and below the frozen convergence,
+relative-performance, wall, and memory limits; degree 3 ranks first. The exact
+terminal decision permits only a new response-blind p030 plan, not p030
+execution, p010, forcing/response, GPU/Metal, T5, or product authority. The
+archive also preserves the packaging-only Linux failure and its separately
+preregistered dual-manifest/platform-dispatch repair. It retains the exact v4
+predecessor pointer, excludes its future v5 self-pointer, and reuses the
+unchanged p010 model and payload through their v3 SHA objects.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 

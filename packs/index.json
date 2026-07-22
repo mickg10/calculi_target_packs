@@ -57,6 +57,14 @@
       "title": "Matrix-free payloaded transfer Generation-8 P1B terminal no-candidate RED evidence with p010 inputs"
     },
     {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_generation9_global_polynomial_p035_green_wip_20260722/manifest.json",
+      "manifest_sha256": "6e76954791cecc100b47f5ea243dec1202cafea5062206ad5e06adf8190be40f",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_generation9_global_polynomial_p035_green_wip_20260722",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer Generation-9 p035 global-polynomial Schwarz terminal-GREEN evidence with p010 inputs"
+    },
+    {
       "manifest_path": "packs/matrix_free_payloaded_transfer_modal_schwarz_red_wip_20260721/manifest.json",
       "manifest_sha256": "d3122b2855a08908e46a57d3feea67964d372ba280a2390d5a3dcd8df106223b",
       "object_count": 3,
