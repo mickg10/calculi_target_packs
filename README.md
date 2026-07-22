@@ -173,6 +173,20 @@ exact v8 predecessor pointer required by the frozen P1A lineage, but contains
 no v9 self-pointer. Publication permits only a separately preregistered P1B
 preparation; p030, p010, response, GPU/Metal, and later gates remain locked.
 
+Registry v10 adds
+`matrix_free_payloaded_transfer_generation8_p1b_preparation_green_wip_20260722`.
+It preserves the separately audited, non-launching Generation-8 P1B
+preparation chain: exact P1A/v9 prerequisites, a self-contained controller
+with no native-run surface, the exact ten-case/ninety-solve logical p035
+ledger, frozen operation/resource/promotion contracts, and independent GREEN
+freeze/ledger audits. No P1B run directory, marker, topology, operator,
+preconditioner action, PCG iteration, spectrum, physical forcing, response,
+p030, p010, GPU, or Metal observation exists. The archive retains the exact
+v9 predecessor pointer required by the P1B lineage but contains no v10 self-
+pointer. Publication permits only a separately preregistered P1B execution
+plan/controller/source freeze; it does not authorize launching a ledger case
+or advancing T5 or any later gate.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 

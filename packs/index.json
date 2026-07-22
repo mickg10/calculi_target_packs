@@ -41,6 +41,14 @@
       "title": "Matrix-free payloaded transfer Generation-8 P1A GREEN setup and RHS evidence with p010 inputs"
     },
     {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_generation8_p1b_preparation_green_wip_20260722/manifest.json",
+      "manifest_sha256": "28c185c0cacf16d7a503a462e91343fe2a857086f7bf688af7457d696ec11936",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_generation8_p1b_preparation_green_wip_20260722",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer Generation-8 P1B GREEN non-launching preparation ledger with p010 inputs"
+    },
+    {
       "manifest_path": "packs/matrix_free_payloaded_transfer_modal_schwarz_red_wip_20260721/manifest.json",
       "manifest_sha256": "d3122b2855a08908e46a57d3feea67964d372ba280a2390d5a3dcd8df106223b",
       "object_count": 3,
