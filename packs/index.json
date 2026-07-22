@@ -17,6 +17,14 @@
       "title": "Matrix-free payloaded transfer generation-6 coarse-polynomial terminal-RED evidence and p010 inputs"
     },
     {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_generation7_execution_repair_red_wip_20260721/manifest.json",
+      "manifest_sha256": "4571cd7ea53c09237c16b8c1602d15b49ba6755562327e07809b38ef959a862c",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_generation7_execution_repair_red_wip_20260721",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer generation-7 execution-repair P1A terminal-RED evidence and p010 inputs"
+    },
+    {
       "manifest_path": "packs/matrix_free_payloaded_transfer_modal_schwarz_red_wip_20260721/manifest.json",
       "manifest_sha256": "d3122b2855a08908e46a57d3feea67964d372ba280a2390d5a3dcd8df106223b",
       "object_count": 3,

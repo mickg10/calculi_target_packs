@@ -133,6 +133,19 @@ value, candidate selection, p010 scan, target response, or later gate exists.
 The archive is independently SHA-addressed, while the unchanged p010 model and
 payload remain exact references to their v3 objects.
 
+Registry v7 adds
+`matrix_free_payloaded_transfer_generation7_execution_repair_red_wip_20260721`.
+It preserves the separately preregistered repair of Generation 6's
+platform-sensitive RHS normalization and incomplete setup-failure telemetry,
+plus the exact terminal prefix of the frozen P1A census. Three setup/RHS cases
+are GREEN; case four is RED because the distributed `0.372 kg` candidate's
+level-0 mass Galerkin audit is `2.32119363768037e-12` versus the immutable
+`2e-12` limit. No RHS vector, operator, PCG, p030 topology, p010 scan, forcing,
+or response followed the RED record. The new source/evidence archive is
+independently SHA-addressed, while the unchanged p010 model and payload remain
+references to their exact v3 release objects. Generation 7 is closed and this
+transport record authorizes no rerun or later gate.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 
