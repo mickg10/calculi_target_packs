@@ -146,6 +146,18 @@ independently SHA-addressed, while the unchanged p010 model and payload remain
 references to their exact v3 release objects. Generation 7 is closed and this
 transport record authorizes no rerun or later gate.
 
+Registry v8 adds
+`matrix_free_payloaded_transfer_generation8_p0_green_wip_20260722`. It
+preserves the Generation-8 dual-platform source/binary freeze and the single
+marker-free p035/p030 P0 observation. All four complete input hashes and both
+native raw headers match; the real Linux preflight used `4,575,232` bytes peak
+RSS, zero swaps, and created no markers. P0 stopped before topology, hierarchy,
+operator, Krylov, forcing, response, p010, GPU, or Metal work. The new
+pointer-free source/evidence archive is independently SHA-addressed, while the
+unchanged p010 model and payload remain exact references to their v3 objects.
+P0 is immutable and cannot be rerun; publication authorizes only a separately
+preregistered P1A preparation, not a P1A launch or any later gate.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 
