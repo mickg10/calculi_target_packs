@@ -187,6 +187,21 @@ pointer. Publication permits only a separately preregistered P1B execution
 plan/controller/source freeze; it does not authorize launching a ledger case
 or advancing T5 or any later gate.
 
+Registry v11 adds
+`matrix_free_payloaded_transfer_generation8_p1b_terminal_red_wip_20260722`.
+It preserves the complete response-blind Generation-8 p035 P1B fixed-action
+screen: selected-host preflight, all ten permanent one-shot cases, exact raw
+native evidence, an integrity-GREEN terminal prefix, and the independent
+terminal no-candidate decision. All candidates pass memory, wall, and swap
+gates, but all fail both residual gates; no method promotes and P2 remains
+locked. The low-memory `h1.20` family uses about `1.187 GB` persistent /
+`1.654 GB` peak at p035, but is 1.53-1.57 times worse than the matching
+Generation-2 baseline in the controlling residual. The archive retains the
+exact v10 predecessor pointer and excludes its v11 self-pointer. It reuses
+the unchanged p010 model and payload as v3 SHA references, but no p010,
+forcing, response, GPU, or Metal result was produced. Generation 8 P1B is
+closed and publication authorizes no rerun or later gate.
+
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.
 
