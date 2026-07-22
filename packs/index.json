@@ -9,6 +9,62 @@
       "title": "Matrix-free payloaded transfer generation-2 block-Schwarz evidence and p010 inputs"
     },
     {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_coarse_polynomial_red_wip_20260721/manifest.json",
+      "manifest_sha256": "e42e667f2a14da4f4e368fc499a44db0ad68f2e8ede6f25603ca9e3ddc2ddd9f",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_coarse_polynomial_red_wip_20260721",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer generation-6 coarse-polynomial terminal-RED evidence and p010 inputs"
+    },
+    {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_generation7_execution_repair_red_wip_20260721/manifest.json",
+      "manifest_sha256": "4571cd7ea53c09237c16b8c1602d15b49ba6755562327e07809b38ef959a862c",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_generation7_execution_repair_red_wip_20260721",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer generation-7 execution-repair P1A terminal-RED evidence and p010 inputs"
+    },
+    {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_generation8_p0_green_wip_20260722/manifest.json",
+      "manifest_sha256": "ebcfa948df07075ef9a4a944cf1dd3227c3dcd4caffd59281b5f80732c77eba9",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_generation8_p0_green_wip_20260722",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer Generation-8 marker-free P0 GREEN evidence and p010 inputs"
+    },
+    {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_generation8_p1a_green_wip_20260722/manifest.json",
+      "manifest_sha256": "99310dd22ddb4a595055ab0ad2386fd62ecb83b302fda9f4c60167221f50c1d5",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_generation8_p1a_green_wip_20260722",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer Generation-8 P1A GREEN setup and RHS evidence with p010 inputs"
+    },
+    {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_generation8_p1b_preparation_green_wip_20260722/manifest.json",
+      "manifest_sha256": "28c185c0cacf16d7a503a462e91343fe2a857086f7bf688af7457d696ec11936",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_generation8_p1b_preparation_green_wip_20260722",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer Generation-8 P1B GREEN non-launching preparation ledger with p010 inputs"
+    },
+    {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_modal_schwarz_red_wip_20260721/manifest.json",
+      "manifest_sha256": "d3122b2855a08908e46a57d3feea67964d372ba280a2390d5a3dcd8df106223b",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_modal_schwarz_red_wip_20260721",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer generation-3 modal-Schwarz RED evidence and p010 inputs"
+    },
+    {
+      "manifest_path": "packs/matrix_free_payloaded_transfer_smoothed_aggregation_red_wip_20260721/manifest.json",
+      "manifest_sha256": "fd5502b9a6f4f2f46069a6f5d107c7b021c908cb456c3f3b0ad88cd096a73ffa",
+      "object_count": 3,
+      "pack_id": "matrix_free_payloaded_transfer_smoothed_aggregation_red_wip_20260721",
+      "status": "work_in_progress",
+      "title": "Matrix-free payloaded transfer generation-4 smoothed-aggregation RED evidence and p010 inputs"
+    },
+    {
       "manifest_path": "packs/matrix_free_payloaded_transfer_wip_20260719/manifest.json",
       "manifest_sha256": "7813f50775c665d698fd18ac082950b867945803bc9e6b3201d7c756ab74ce79",
       "object_count": 1,
