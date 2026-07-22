@@ -1,0 +1,77 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "matrix_free_payloaded_transfer_generation8_p0_green_wip_20260722",
+  "title": "Matrix-free payloaded transfer Generation-8 marker-free P0 GREEN evidence and p010 inputs",
+  "status": "work_in_progress",
+  "created_utc": "2026-07-22T05:16:13Z",
+  "source": {
+    "repository": "unpublished:vibration_mount_worktree",
+    "branch": "modal-schwarz-generation3-20260720",
+    "commit": "63575f3ad4933f54f2335930897ea3e2c094b42e",
+    "provenance": "Pointer-free snapshot of ccx_optimize/repro_cases/matrix_free_payloaded_transfer_20260716 after the Generation-8 dual-platform implementation/source freeze and the one marker-free p035/p030 P0 observation. The package is ignored by, and newer than, the outer commit; its immutable archive, internal manifest, frozen plans/source/binaries, real P0 record, independent audit, post-observation lock, and preserved RED fixture logs bind the delivered bytes. The outer worktree also contains unrelated user changes and has no remote."
+  },
+  "objects": [
+    {
+      "role": "portable_generation8_marker_free_p0_green_wip_source_reference_test_and_handoff_archive",
+      "sha256": "907782b8bdc89938c46578f38dc9bdec090c2299b280798a8500426ff37b14d7",
+      "bytes": 12495463,
+      "asset_name": "sha256-907782b8bdc89938c46578f38dc9bdec090c2299b280798a8500426ff37b14d7.tar.zst",
+      "release_tag": "packs-v8-20260722",
+      "format": "tar.zst",
+      "unpacked_sha256": "83f04bb6c27b5706bbea615603e550a3a661fdbd084d2d78196fb0f42129be18",
+      "unpacked_bytes": 93706240,
+      "member_count": 638
+    },
+    {
+      "role": "row681_v18b_p010_structure_model",
+      "sha256": "1515b4d2b1385a5303ffbe65b22094a298f7e156c709ac65b3328894cf63679a",
+      "bytes": 4723841,
+      "asset_name": "sha256-1515b4d2b1385a5303ffbe65b22094a298f7e156c709ac65b3328894cf63679a.row681_v18b_p010_structure_model.vxm.zst",
+      "release_tag": "packs-v3-20260720",
+      "format": "ccx_vxm.zst",
+      "unpacked_sha256": "7e8befe1d992ad75c2f6ae6c790291c5c41faf87980358b5205df7db8d326a4c",
+      "unpacked_bytes": 120334988
+    },
+    {
+      "role": "row681_v18b_p010_distributed_payload_0p372kg",
+      "sha256": "397fb88719d1e041e628bb001f1dd98a251fe7bbb403441aa8b31126609ded8f",
+      "bytes": 409974,
+      "asset_name": "sha256-397fb88719d1e041e628bb001f1dd98a251fe7bbb403441aa8b31126609ded8f.row681_v18b_p010_lands_0p372kg.sidecar.zst",
+      "release_tag": "packs-v3-20260720",
+      "format": "ccx_payload_sidecar.zst",
+      "unpacked_sha256": "64bc1ac8118d558299fca43de91c490f67469eddeb6001848051f07783806720",
+      "unpacked_bytes": 5040280
+    }
+  ],
+  "verification": {
+    "integrity_and_extract": "python3 scripts/fetch_pack.py matrix_free_payloaded_transfer_generation8_p0_green_wip_20260722 --dest downloads --extract",
+    "clean_native_build_and_tests": "./scripts/build.sh --test",
+    "package_audit": "./scripts/audit_package.sh --out /tmp/matrix_free_transfer_package_audit.json",
+    "recursive_clean_copy": "./scripts/verify_release.sh",
+    "internal_manifest": "./scripts/write_manifest.sh --check",
+    "p0_summary_inspection": "python3 -m json.tool reference/t5_generation8_anchor_preflight_20260722.json",
+    "p0_audit_inspection": "python3 -m json.tool reference/t5_generation8_anchor_preflight_audit_20260722.json",
+    "packaging_audit_inspection": "python3 -m json.tool reference/t5_generation8_p0_packaging_audit_20260722.json",
+    "included_gate_frontier": "T0-T4 green; T5 red; generations 2-7 evidence/markers immutable; Generation-8 P0 green and locked; P1A/P1B/p030-topology/p010/response and later gates absent"
+  },
+  "claims": [
+    "The source/evidence archive is pointer-free and content-addressed. Its 609-entry internal manifest has SHA-256 9c193b1ed60114efa39f547b92a70f7700bc1deddc5deee945d2a0649b142183 and includes the exact Generation-8 plans/audits, dual-platform source/binary freezes and contract evidence, marker-free real P0 record, independent P0 audit, post-observation test lock, and preserved RED fixture evidence.",
+    "The one real P0 ran on quiet Linux x86_64 against both full p035 and p030 model/payload files. All four complete-file SHA-256 identities and both native raw headers match their frozen anchors; the run used 4575232 bytes peak RSS, zero swaps, and created zero Generation-8 markers.",
+    "P0 stopped before topology, pattern-table, hierarchy, operator, Krylov, physical forcing, transfer output, target response, p010, GPU, or Metal evaluation. It authorizes only a separately preregistered P1A preparation, not a P1A launch.",
+    "The local macOS launcher refused before opening an input because 40992825344 free disk bytes were below the exact 68719476736-byte floor. The same frozen binary and plan then ran on the quiet Linux host with 1195943473152 free bytes before input open.",
+    "The post-observation test-lock v3 has SHA-256 9d433db85be83f81aa94e6289fc67d8cdfc9b2e127b002f914a3262807e9b04c. Production controller, launcher, historical source freeze, and evidence are immutable; only the named P0 contract test drift was admitted, and P0 rerun is locked.",
+    "The final packaged live tree and its recursive clean copy each pass 266/266 tests. A separate pointer-free staging verification repeated both 266/266 passes and exited zero; its local capture is 125149 bytes with SHA-256 f04625719522605ba2ca2245450b6a7ef4f57d6356eb94f32eddae68c87e3a51.",
+    "Two normalized archive builds from the restored manifest-only staging tree are byte-identical. The archive has 638 normalized non-root members, compressed SHA-256 907782b8bdc89938c46578f38dc9bdec090c2299b280798a8500426ff37b14d7, and normalized tar SHA-256 83f04bb6c27b5706bbea615603e550a3a661fdbd084d2d78196fb0f42129be18.",
+    "The separately SHA-addressed p010 VXM and exact 0.372 kg distributed-payload objects are reused byte-for-byte from immutable release packs-v3-20260720 rather than duplicated; Generation 8 did not open, scan, or evaluate them."
+  ],
+  "non_claims": [
+    "This work-in-progress pack is not an optimized solver release, a certified p010 transfer curve, or a product Gate 13 result.",
+    "T5 remains red. P1A launch, P1B, p030 topology/calibration, candidate selection, qualification, p010 topology/response, T6-T14, N1, N2, N3, GPU/Metal acceptance, and product authority are not claimed.",
+    "Generation-8 P0 must never be rerun on any host. Its summary, audit, raw run files, test lock, and preserved RED fixture logs must not be removed, rewritten, or reinterpreted as response evidence.",
+    "P0 proves exact input/header identity and orchestration discipline only. It supplies no convergence value, memory bound for topology or response, preconditioner quality, physical accuracy, or performance result.",
+    "No positive-shift operator, PCG solve, physical forcing, damping, target dynamic operator, transfer output, or target response was evaluated.",
+    "The 4575232-byte P0 peak does not establish p010 response memory or T10 authority. More GPU throughput cannot substitute for the still-absent mathematical and memory gates.",
+    "Exact local-factor sharing remains limited to the recorded uniform isotropic structured C3D8, fixed/free topology, and diagonal translational nodal-mass coefficient classes. Other physics require complete signature extensions or sharing disabled.",
+    "The live registry pointer is deliberately absent from its own source archive under the acyclic-pointer protocol."
+  ]
+}
