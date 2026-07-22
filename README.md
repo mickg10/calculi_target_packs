@@ -80,7 +80,10 @@ is known. Use this order:
 
 The live pointer must record `registry_pointer_in_archive: false` and the exact
 excluded path. Never try to find a self-referential hash or retarget an older
-tag.
+tag. A frozen predecessor pointer may remain in a later archive when a frozen
+source lineage hashes it, provided it names only the predecessor, is described
+as historical prerequisite evidence, and the later archive's own pointer is
+written to a distinct excluded path after publication.
 
 Registry v2 also completes the previously omitted decompressed byte count for
 the frozen 0.35 mm payloaded deck. Its release object and both compressed and
@@ -157,6 +160,18 @@ pointer-free source/evidence archive is independently SHA-addressed, while the
 unchanged p010 model and payload remain exact references to their v3 objects.
 P0 is immutable and cannot be rerun; publication authorizes only a separately
 preregistered P1A preparation, not a P1A launch or any later gate.
+
+Registry v9 adds
+`matrix_free_payloaded_transfer_generation8_p1a_green_wip_20260722`. It
+preserves the separately preregistered ten-case p035 P1A setup/RHS/resource
+census. All ten one-shot cases are GREEN with native return zero, all 30 RHS
+audits and all required internal/shadow mass-Gram audits valid, and zero
+swaps. The `h1.20` family has materially lower setup storage than the
+`h0.70` control. P1A applies no preconditioner/operator and runs no PCG, so it
+does not select a degree or condition or promote T5. The archive retains the
+exact v8 predecessor pointer required by the frozen P1A lineage, but contains
+no v9 self-pointer. Publication permits only a separately preregistered P1B
+preparation; p030, p010, response, GPU/Metal, and later gates remain locked.
 
 The registry is an identity and transport layer. A stored target is not, by
 itself, a numerical pass, product result, or upstream CalculiX bug finding.

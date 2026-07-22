@@ -1,0 +1,78 @@
+{
+  "schema": "calculi_target_pack_v1",
+  "pack_id": "matrix_free_payloaded_transfer_generation8_p1a_green_wip_20260722",
+  "title": "Matrix-free payloaded transfer Generation-8 P1A GREEN setup and RHS evidence with p010 inputs",
+  "status": "work_in_progress",
+  "created_utc": "2026-07-22T08:25:22Z",
+  "source": {
+    "repository": "unpublished:vibration_mount_worktree",
+    "branch": "modal-schwarz-generation3-20260720",
+    "commit": "63575f3ad4933f54f2335930897ea3e2c094b42e",
+    "provenance": "Manifest-exact snapshot of ccx_optimize/repro_cases/matrix_free_payloaded_transfer_20260716 after the separately preregistered Generation-8 P1A execution completed all ten p035 setup/RHS/resource cases GREEN. The package is ignored by and newer than the outer commit. Frozen plans, source and binary identities, selected-host preflight, ten permanent one-shot markers, all raw case artifacts, terminal independent prefix audit, and post-observation runner contract bind the delivered bytes. Unrelated user worktree changes are not included."
+  },
+  "objects": [
+    {
+      "role": "portable_generation8_p1a_green_setup_rhs_resource_source_reference_test_and_handoff_archive",
+      "sha256": "cabc7eb41dff367004636bb1318dcd75aef263325457774cde20bd5e71df05bd",
+      "bytes": 13260261,
+      "asset_name": "sha256-cabc7eb41dff367004636bb1318dcd75aef263325457774cde20bd5e71df05bd.tar.zst",
+      "release_tag": "packs-v9-20260722",
+      "format": "tar.zst",
+      "unpacked_sha256": "e7a810f0c90de7fa04f1ab1a85de5d10c5e9dd4d43dad1573a30ec4b736fe3ed",
+      "unpacked_bytes": 101017600,
+      "member_count": 742
+    },
+    {
+      "role": "row681_v18b_p010_structure_model",
+      "sha256": "1515b4d2b1385a5303ffbe65b22094a298f7e156c709ac65b3328894cf63679a",
+      "bytes": 4723841,
+      "asset_name": "sha256-1515b4d2b1385a5303ffbe65b22094a298f7e156c709ac65b3328894cf63679a.row681_v18b_p010_structure_model.vxm.zst",
+      "release_tag": "packs-v3-20260720",
+      "format": "ccx_vxm.zst",
+      "unpacked_sha256": "7e8befe1d992ad75c2f6ae6c790291c5c41faf87980358b5205df7db8d326a4c",
+      "unpacked_bytes": 120334988
+    },
+    {
+      "role": "row681_v18b_p010_distributed_payload_0p372kg",
+      "sha256": "397fb88719d1e041e628bb001f1dd98a251fe7bbb403441aa8b31126609ded8f",
+      "bytes": 409974,
+      "asset_name": "sha256-397fb88719d1e041e628bb001f1dd98a251fe7bbb403441aa8b31126609ded8f.row681_v18b_p010_lands_0p372kg.sidecar.zst",
+      "release_tag": "packs-v3-20260720",
+      "format": "ccx_payload_sidecar.zst",
+      "unpacked_sha256": "64bc1ac8118d558299fca43de91c490f67469eddeb6001848051f07783806720",
+      "unpacked_bytes": 5040280
+    }
+  ],
+  "verification": {
+    "integrity_and_extract": "python3 scripts/fetch_pack.py matrix_free_payloaded_transfer_generation8_p1a_green_wip_20260722 --dest downloads --extract",
+    "clean_native_build_and_tests": "./scripts/build.sh --test",
+    "package_audit": "./scripts/audit_package.sh --out /tmp/matrix_free_transfer_package_audit.json",
+    "recursive_clean_copy": "./scripts/verify_release.sh",
+    "internal_manifest": "./scripts/write_manifest.sh --check",
+    "p1a_terminal_audit_inspection": "python3 -m json.tool runs/t5_generation8_p1a_v1/p1a_setup_rhs_prefix_audit.json",
+    "p1a_preflight_audit_inspection": "python3 -m json.tool reference/t5_generation8_p1a_execution_preflight_audit_20260722.json",
+    "included_gate_frontier": "T0-T4 green; T5 red; Generation-8 P0 immutable; P1A setup/RHS/resource census green_complete and immutable; P1B/p030/p010/response and later gates absent"
+  },
+  "claims": [
+    "The source/evidence archive is content-addressed. Its 690-entry internal manifest has SHA-256 d38c9f18395f4e4744046b0ecaad00e4adda40bd58fb4cd174e4fc9b9e97e1a8 and includes the exact Generation-8 lineage, P1A plan and audit, execution source freeze and audit, selected-host preflight and audit, all ten one-shot markers, all raw case artifacts, terminal prefix audit, and post-observation runner contract.",
+    "Exactly ten p035 setup cases ran sequentially on quiet Linux x86_64 research3 in the frozen candidate-major order. Every native process returned zero, every case ended setup_green, all 30 RHS audits passed, all required internal and shadow 14-probe mass-Gram audits passed, and every process recorded zero swaps.",
+    "The terminal exact-prefix audit is 6029 bytes at SHA-256 efa54be5b80dd95cf1a5ea8b3d1ffda33fa7a744d1dddb5050a3d72f0921fb57. It reports green_complete, consumed_count 10, no failed checks, and grants only separate P1B preparation/preregistration.",
+    "Measured structure/distributed persistent storage is 97969385/97969385 bytes for the Generation-2 baseline, 1984881516/1995747860 bytes for h0.70/d3/k20, and 845873662/856740006 bytes for every h1.20 setup. Corresponding maximum peak RSS is 342036480, 2725326848, and 1483595776 bytes; maximum transient-audit storage is 729578988 bytes.",
+    "The worst six-field Gram Frobenius relative error is 2.726174195640096e-14 and worst maximum-entry backward error is 7.614215795600055e-14, both below the frozen 1.81898940354627e-12 envelope.",
+    "P1A emitted exactly zero configuration, preconditioner-application, operator-application, PCG, physical-forcing, transfer-output, or target-response records. The result is setup/RHS/resource authority only.",
+    "The source tree, its manifest-only recursive copy, the exact registry staging tree, and that staging tree's recursive copy each pass 298/298 tests plus native, package-schema, and no-heavy-work verification.",
+    "Two normalized archive builds are byte-identical. The archive has 742 normalized members, compressed SHA-256 cabc7eb41dff367004636bb1318dcd75aef263325457774cde20bd5e71df05bd, and normalized tar SHA-256 e7a810f0c90de7fa04f1ab1a85de5d10c5e9dd4d43dad1573a30ec4b736fe3ed.",
+    "The archive retains the exact v8 predecessor pointer at reference/target_pack_registry_v1.json because both P1A source freezes hash it as an immutable prerequisite. That predecessor pointer names v8, not this v9 archive. The new live v9 pointer is created only after publication under a distinct path and is absent from this archive, preserving acyclic identity.",
+    "The separately SHA-addressed p010 VXM and exact 0.372 kg distributed-payload objects are reused byte-for-byte from immutable release packs-v3-20260720 rather than duplicated; Generation 8 P1A did not open or evaluate p010."
+  ],
+  "non_claims": [
+    "This work-in-progress pack is not an optimized solver release, a certified p010 transfer curve, or a product Gate 13 result.",
+    "T5 remains red. P1A measured no preconditioner action or convergence and does not select among degree 3/4 or condition 20/40. P1B execution, p030 topology/calibration, qualification, p010, T6-T14, N1, N2, N3, GPU/Metal acceptance, and product authority are not claimed.",
+    "Generation-8 P1A must never be rerun. Its ten markers, records, source freeze, preflight, and terminal audit must not be removed, rewritten, or reinterpreted as response evidence.",
+    "Equal setup storage for the h1.20 degree and condition variants does not imply equal polynomial-action quality; those coefficients are not exercised in P1A setup mode.",
+    "The reported p035 memory figures do not establish p010 response memory or T10 authority.",
+    "No positive-shift operator action, PCG solve, physical forcing, damping response, transfer output, target response, GPU kernel, or Metal kernel was evaluated.",
+    "Exact local-factor sharing remains limited to the recorded uniform isotropic structured C3D8, fixed/free topology, and diagonal translational nodal-mass coefficient classes. Other physics require complete signature extensions or sharing disabled.",
+    "The v8 pointer retained in the archive is frozen predecessor provenance, not an active v9 pointer. The v9 self-pointer is deliberately absent under the acyclic-pointer protocol."
+  ]
+}
